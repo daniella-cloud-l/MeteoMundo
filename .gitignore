@@ -1,0 +1,8 @@
+# dados privados (password do WiFi): nao publicar
+segredos.h
+
+# ficheiros temporarios
+build/
+*.bak
+.vscode/
+.DS_Store
