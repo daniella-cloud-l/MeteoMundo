@@ -6,7 +6,7 @@
 | **Versão** | 0.3.0 |
 | **Data da versão** | 02/12/2026 |
 | **Unidade curricular** | Projeto I (2026/2027) |
-| **Repositório** | https://github.com/UTILIZADOR/MeteoMundo *(substituir pelo link real)* |
+| **Repositório** | https://github.com/daniella-cloud-l/MeteoMundo 
 
 ## Descrição
 
@@ -63,11 +63,11 @@ MeteoMundo/
   - Adafruit AHTX0
   - Adafruit BMP280 Library
   - ArduinoJson (versão 7)
-- Uma rede WiFi de **2.4 GHz** (o hotspot do telemóvel serve)
+- Uma rede WiFi (o hotspot do telemóvel serve)
 
 ## Instalação
 
-1. Clonar o repositório: `git clone https://github.com/UTILIZADOR/MeteoMundo.git`
+1. Clonar o repositório: `git clone https://github.com/daniella-cloud-l/MeteoMundo.git`
 2. Na pasta `no1_estacao/`, copiar `segredos_exemplo.h` para `segredos.h` e preencher o nome e a password da rede WiFi. O ficheiro `segredos.h` não é enviado para o GitHub (está no `.gitignore`).
 3. Abrir `no1_estacao/no1_estacao.ino` no Arduino IDE.
 4. Escolher a placa **ESP32C6 Dev Module** e a porta COM da entrada **UART** do ESP32-C6.
